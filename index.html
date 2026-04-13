@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>니카언니의 호구 탈출하기 | 당당한 연애의 시작</title>
+    <!-- 검색엔진 최적화 (SEO) -->
+    <meta name="description" content="매번 퍼주고 상처받는 연애는 이제 그만! 니카언니가 당신을 호구의 늪에서 구출해 드립니다.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts and Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">니카언니의 <span>호구 탈출하기</span></div>
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <div class="nav-links">
+                <a href="#services">상담안내</a>
+                <a href="#products">추천자료</a>
+                <a href="#free">무료자료</a>
+            </div>
+            <a href="javascript:void(0)" onclick="openReservationModal()" class="btn-contact">상담 예약하기</a>
+            <button onclick="openAdmin()" class="btn-admin-top" title="관리자 설정"><i class="fas fa-cog"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">을의 연애는 이제 그만!</span>
+            <h1 id="main-heading">상처받기만 했던 연애,<br>이제 당당한 주인공이 되세요 <span class="hero-heart"><i class="fas fa-heart"></i></span></h1>
+            <p>매번 맞춰주다 지친 당신을 위해, 영리하게 사랑받고 나를 지키는 해답을 드립니다.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">상담 살펴보기</a>
+                <a href="#products" class="btn-secondary">상품 보기</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services (Pricing) -->
+    <section id="services" class="services">
+        <h2>1:1 프라이빗 상담</h2>
+        <p class="section-desc">현재 나의 호구 지수에 꼭 맞는 처방전을 받아보세요</p>
+        
+        <div class="pricing-cards">
+            <!-- Card 1 -->
+            <div class="card" id="pricing-coffee-chat">
+                <div class="card-header">
+                    <h3>커피챗</h3>
+                    <p class="price">3,500<span>원</span></p>
+                </div>
+                <div class="card-body">
+                    <p>10분 미니 호구 진단. 이번에도 나만 속앓이 중인가요? 딱 커피 한 잔 값으로 객관적인 팩트 체크!</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 나의 연애 패턴 1차 진단</li>
+                        <li><i class="fas fa-check"></i> 10분 짧고 굵은 팩트 폭격</li>
+                    </ul>
+                    <button onclick="openReservationModal('#pricing-coffee-chat')" class="btn-block" style="border:none; cursor:pointer; font-size:1rem; width:100%;">예약하기</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card" id="pricing-mini-reading">
+                <div class="card-header">
+                    <h3>미니 카운셀링</h3>
+                    <p class="price">9,900<span>원</span></p>
+                </div>
+                <div class="card-body">
+                    <p>30분 집중 코칭. 맨날 양보하고 참기만 하는 연애, 이제 그만! 내 권리를 찾는 원포인트 조언.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 30분 집중 갑을 관계 분석</li>
+                        <li><i class="fas fa-check"></i> 단호하게 선 긋는 대화 팁</li>
+                    </ul>
+                    <button onclick="openReservationModal('#pricing-mini-reading')" class="btn-block" style="border:none; cursor:pointer; font-size:1rem; width:100%;">예약하기</button>
+                </div>
+            </div>
+
+            <!-- Card 3 (Popular) -->
+            <div class="card popular" id="pricing-deep-reading">
+                <div class="badge-popular">BEST 추천</div>
+                <div class="card-header">
+                    <h3>딥 카운셀링 (연애/결혼)</h3>
+                    <p class="price">35,000<span>원</span></p>
+                </div>
+                <div class="card-body">
+                    <p>1시간 심층 진단. 가스라이팅, 어장관리 등 독이 되는 관계를 끊어내고 나를 되찾는 실전 액션 플랜.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 1시간 심층 심리 분석</li>
+                        <li><i class="fas fa-check"></i> 호구 취급받는 근본 원인 파악</li>
+                        <li><i class="fas fa-check"></i> 자존감 회복 및 실전 대처 플랜</li>
+                    </ul>
+                    <button onclick="openReservationModal('#pricing-deep-reading')" class="btn-block btn-popular" style="border:none; cursor:pointer; font-size:1rem; width:100%;">예약하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Products -->
+    <section id="products" class="products">
+        <h2>호구 탈출 가이드 & 자존감 회복 특강</h2>
+        <p class="section-desc">니카언니의 현실적인 노하우로 나를 보호하며 사랑하는 법을 배워보세요.</p>
+
+        <div class="grid-container">
+            <div class="grid-item" id="product-ebook-1">
+                <div class="img-placeholder" onclick="openPaymentModal('#product-ebook-1')" style="cursor: pointer;" title="결제하기"><i class="fas fa-circle"></i></div>
+                <span class="tag">E-BOOK</span>
+                <h3>더 이상 호구 잡히지 않는<br>연애의 정석</h3>
+                <p class="price">12,000원</p>
+                <button onclick="openPaymentModal('#product-ebook-1')" class="btn-block" style="margin-top:15px; width:100%; border:none; cursor:pointer; font-size:1rem;">구매하기</button>
+            </div>
+            <div class="grid-item" id="product-ebook-2">
+                <div class="img-placeholder" onclick="openPaymentModal('#product-ebook-2')" style="cursor: pointer;" title="결제하기"><i class="fas fa-heart"></i></div>
+                <span class="tag">E-BOOK</span>
+                <h3>상대에게 끌려다니지 않는<br>주도권 대화법</h3>
+                <p class="price">9,900원</p>
+                <button onclick="openPaymentModal('#product-ebook-2')" class="btn-block" style="margin-top:15px; width:100%; border:none; cursor:pointer; font-size:1rem;">구매하기</button>
+            </div>
+            <div class="grid-item" id="product-video-1">
+                <div class="img-placeholder" onclick="openPaymentModal('#product-video-1')" style="cursor: pointer;" title="결제하기"><i class="fas fa-video"></i></div>
+                <span class="tag">VIDEO</span>
+                <h3>나만 눈치 보는<br>비참한 연애 거르는 5가지</h3>
+                <p class="price">29,000원</p>
+                <button onclick="openPaymentModal('#product-video-1')" class="btn-block" style="margin-top:15px; width:100%; border:none; cursor:pointer; font-size:1rem;">구매하기</button>
+            </div>
+            <div class="grid-item" id="product-video-2">
+                <div class="img-placeholder" onclick="openPaymentModal('#product-video-2')" style="cursor: pointer;" title="결제하기"><i class="fas fa-play-circle"></i></div>
+                <span class="tag">VIDEO</span>
+                <h3>'을'의 연애를 끝내는<br>30일 자존감 루틴 특강</h3>
+                <p class="price">45,000원</p>
+                <button onclick="openPaymentModal('#product-video-2')" class="btn-block" style="margin-top:15px; width:100%; border:none; cursor:pointer; font-size:1rem;">구매하기</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Materials -->
+    <section id="free" class="free">
+        <h2>무료 배포 자료 🎁</h2>
+        <div class="grid-container-2">
+            <div class="free-card" id="free-worksheet">
+                <h3>나의 연애 호구 지수 테스트</h3>
+                <p>내가 혹시 이 구역의 호구? 객관적인 문항으로 나의 현 상태를 진단해보세요.</p>
+                <a href="#" class="btn-outline">무료 다운로드</a>
+            </div>
+            <div class="free-card" id="free-checklist">
+                <h3>당당한 연애 십계명 체크리스트</h3>
+                <p>무례한 요구를 거절하고 나를 1순위로 지키는 건강한 프레임 체크리스트.</p>
+                <a href="#" class="btn-outline">무료 다운로드</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="brand">니카언니의 호구 탈출 카운셀링소</div>
+            <p>당신이 언제나 당당하게 대우받고 사랑받기를 응원합니다.</p>
+            
+            <div class="social-links">
+                <a href="https://www.youtube.com/watch?v=R9Pj6mc9mxc" target="_blank" class="social-youtube" aria-label="YouTube" title="유튜브"><i class="fab fa-youtube"></i></a>
+                <a href="https://blog.naver.com/jagunni77" target="_blank" class="social-blog" aria-label="Blog" title="블로그"><i class="fas fa-blog"></i></a>
+                <a href="#" target="_blank" class="social-kakao" aria-label="KakaoTalk" title="카카오톡"><i class="fas fa-comment"></i></a>
+                <a href="#" target="_blank" class="social-instagram" aria-label="Instagram" title="인스타그램"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <p class="copyright">© 2026 니카언니 상담소. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <a href="javascript:void(0)" onclick="openReservationModal()" class="floating-chat" aria-label="채팅 상담 시작하기"><i class="fas fa-comment"></i></a>
+
+    <!-- Admin Password Modal -->
+    <div id="adminModal" class="modal-overlay">
+        <div class="modal-content" id="modal-login">
+            <h3>관리자 접속</h3>
+            <p>비밀번호를 입력해주세요.</p>
+            <input type="password" id="adminPassword" placeholder="비밀번호 입력" onkeypress="if(event.key === 'Enter') checkAdminPassword()">
+            <div class="modal-buttons">
+                <button onclick="closeAdmin()" class="btn-modal-cancel">취소</button>
+                <button onclick="checkAdminPassword()" class="btn-modal-confirm">확인</button>
+            </div>
+        </div>
+        <!-- Admin Dashboard Modal -->
+        <div class="modal-content" id="modal-settings" style="display: none; max-width: 600px; max-height: 85vh; overflow-y: auto; text-align: left;">
+            <h3 style="text-align: center; margin-bottom: 20px;">홈페이지 관리</h3>
+            <p style="text-align: center; font-size: 0.85rem; color: #888; margin-bottom: 20px;">수정한 내용은 사이트에 즉시 반영됩니다.</p>
+            
+            <div id="admin-editor">
+                <hr style="margin: 15px 0; border: none; border-top: 1px solid #ddd;">
+                <h4 style="margin-bottom: 15px; color: var(--primary-color);">[ 1:1 상담 메뉴 ]</h4>
+                
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">메뉴 1 (커피챗)</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-sv1-title" placeholder="메뉴 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-sv1-price" placeholder="가격 (예: 3,500<span>원</span>)" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+                
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">메뉴 2 (미니 카운셀링)</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-sv2-title" placeholder="메뉴 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-sv2-price" placeholder="가격 (예: 9,900<span>원</span>)" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">메뉴 3 (딥 카운셀링)</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-sv3-title" placeholder="메뉴 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-sv3-price" placeholder="가격 (예: 35,000<span>원</span>)" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+
+                <hr style="margin: 25px 0 15px 0; border: none; border-top: 1px solid #ddd;">
+                <h4 style="margin-bottom: 15px; color: var(--secondary-color);">[ 추천 자료 (E-BOOK & VIDEO) ]</h4>
+
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">자료 1</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-pd1-title" placeholder="자료 이름 (<br> 포함 가능)" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-pd1-price" placeholder="가격" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">자료 2</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-pd2-title" placeholder="자료 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-pd2-price" placeholder="가격" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">자료 3</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-pd3-title" placeholder="자료 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-pd3-price" placeholder="가격" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <label style="font-weight: bold; font-size: 0.9rem;">자료 4</label>
+                    <div style="display: flex; gap: 10px; margin-top: 5px;">
+                        <input type="text" id="edit-pd4-title" placeholder="자료 이름" style="flex: 2; margin-bottom: 0;">
+                        <input type="text" id="edit-pd4-price" placeholder="가격" style="flex: 1; margin-bottom: 0;">
+                    </div>
+                </div>
+
+                <hr style="margin: 25px 0 15px 0; border: none; border-top: 1px solid #ddd;">
+                <h4 style="margin-bottom: 15px;">[ 관리자 비밀번호 변경 ]</h4>
+                <input type="password" id="newAdminPassword" placeholder="새 비밀번호 입력 (기존 유지 시 빈칸)" style="margin-bottom: 25px;">
+            </div>
+
+            <div class="modal-buttons">
+                <button onclick="closeAdmin()" class="btn-modal-cancel">닫기</button>
+                <button onclick="saveAdminData()" class="btn-modal-confirm">저장 및 적용</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 400px; text-align: left;">
+            <h3 style="text-align: center; margin-bottom: 20px;">상담 예약하기</h3>
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">이름</label>
+                <input type="text" id="res-name" placeholder="이름을 입력하세요" style="text-align: left; margin-bottom: 0;">
+            </div>
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">전화번호</label>
+                <input type="tel" id="res-phone" placeholder="010-0000-0000" style="text-align: left; margin-bottom: 0;">
+            </div>
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">예약 희망 시간</label>
+                <input type="datetime-local" id="res-time" style="text-align: left; margin-bottom: 0;">
+            </div>
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">예약 메뉴</label>
+                <select id="res-menu" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; outline: none; background: white; cursor: pointer;">
+                    <option value="">메뉴를 선택해주세요</option>
+                </select>
+            </div>
+            <div class="form-group" style="margin-bottom: 25px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">메모 (선택)</label>
+                <textarea id="res-memo" placeholder="상담에 필요한 간략한 내용을 남겨주세요." style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; outline: none; margin-bottom: 0; resize: vertical; min-height: 80px;"></textarea>
+            </div>
+            <div class="modal-buttons">
+                <button onclick="closeReservationModal()" class="btn-modal-cancel">취소</button>
+                <button onclick="submitReservation()" class="btn-modal-confirm">예약 신청</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 400px; text-align: left;">
+            <h3 style="text-align: center; margin-bottom: 5px;">결제하기</h3>
+            <p id="pay-product-name" style="text-align: center; font-weight: bold; color: var(--primary-color); margin-bottom: 5px;">상품명</p>
+            <p id="pay-product-price" style="text-align: center; font-size: 1.5rem; font-weight: 800; margin-bottom: 20px;">0원</p>
+            
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">주문자 이름</label>
+                <input type="text" id="pay-name" placeholder="이름을 입력하세요" style="text-align: left; margin-bottom: 0;">
+            </div>
+            <div class="form-group" style="margin-bottom: 15px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">전화번호</label>
+                <input type="tel" id="pay-phone" placeholder="010-0000-0000" style="text-align: left; margin-bottom: 0;">
+            </div>
+            
+            <div class="form-group" style="margin-bottom: 25px;">
+                <label style="font-weight: bold; font-size: 0.9rem; display: block; margin-bottom: 5px;">결제 수단</label>
+                <select id="pay-method" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; outline: none; background: white; cursor: pointer;" onchange="toggleAccountInfo()">
+                    <option value="">결제수단을 선택해주세요</option>
+                    <option value="계좌이체">계좌이체</option>
+                    <option value="신용/체크카드">신용/체크카드</option>
+                    <option value="휴대폰 결제">휴대폰 결제</option>
+                </select>
+                <div id="pay-account-info" style="display:none; margin-top:10px; padding:15px; background:#f9f9f9; border-radius:8px; font-size:0.9rem; color:#555; text-align:center;">
+                    <strong>우리은행 1002-123-456789</strong><br>예금주: 니카언니 상담소
+                </div>
+            </div>
+            
+            <div class="modal-buttons">
+                <button onclick="closePaymentModal()" class="btn-modal-cancel">취소</button>
+                <button onclick="submitPayment()" class="btn-modal-confirm">결제 진행</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Check Script -->
+    <script>
+        const editableElements = [
+            { id: 'sv1-title', selector: '#pricing-coffee-chat h3' },
+            { id: 'sv1-price', selector: '#pricing-coffee-chat .price' },
+            { id: 'sv2-title', selector: '#pricing-mini-reading h3' },
+            { id: 'sv2-price', selector: '#pricing-mini-reading .price' },
+            { id: 'sv3-title', selector: '#pricing-deep-reading h3' },
+            { id: 'sv3-price', selector: '#pricing-deep-reading .price' },
+            { id: 'pd1-title', selector: '#product-ebook-1 h3' },
+            { id: 'pd1-price', selector: '#product-ebook-1 .price' },
+            { id: 'pd2-title', selector: '#product-ebook-2 h3' },
+            { id: 'pd2-price', selector: '#product-ebook-2 .price' },
+            { id: 'pd3-title', selector: '#product-video-1 h3' },
+            { id: 'pd3-price', selector: '#product-video-1 .price' },
+            { id: 'pd4-title', selector: '#product-video-2 h3' },
+            { id: 'pd4-price', selector: '#product-video-2 .price' }
+        ];
+
+        // 1. 페이지 로드 시 저장된 데이터가 있다면 홈페이지에 덮어씌움
+        window.addEventListener('DOMContentLoaded', () => {
+            const storedData = JSON.parse(localStorage.getItem('siteContent')) || {};
+            editableElements.forEach(el => {
+                if (storedData[el.id]) {
+                    document.querySelector(el.selector).innerHTML = storedData[el.id];
+                }
+            });
+        });
+
+        function getCorrectPassword() {
+            return localStorage.getItem('adminPwd') || '1234';
+        }
+
+        function openAdmin() {
+            document.getElementById('adminModal').style.display = 'flex';
+            document.getElementById('modal-login').style.display = 'block';
+            document.getElementById('modal-settings').style.display = 'none';
+            document.getElementById('adminPassword').value = '';
+            document.getElementById('adminPassword').focus();
+        }
+
+        function closeAdmin() {
+            document.getElementById('adminModal').style.display = 'none';
+        }
+
+        function checkAdminPassword() {
+            const pwd = document.getElementById('adminPassword').value;
+            const correctPwd = getCorrectPassword();
+            
+            if (pwd === correctPwd) {
+                // 로그인 성공 시 대시보드 로드
+                document.getElementById('modal-login').style.display = 'none';
+                document.getElementById('modal-settings').style.display = 'block';
+                
+                // 현재 홈페이지에 반영된(또는 기본) 텍스트를 Input 창에 불러오기
+                editableElements.forEach(el => {
+                    const currentHtml = document.querySelector(el.selector).innerHTML;
+                    document.getElementById('edit-' + el.id).value = currentHtml;
+                });
+                document.getElementById('newAdminPassword').value = '';
+            } else {
+                alert('비밀번호가 올바르지 않습니다.');
+                document.getElementById('adminPassword').value = '';
+                document.getElementById('adminPassword').focus();
+            }
+        }
+
+        function saveAdminData() {
+            // 입력된 데이터를 수집하여 로컬스토리지에 저장
+            const newData = {};
+            editableElements.forEach(el => {
+                const val = document.getElementById('edit-' + el.id).value;
+                newData[el.id] = val;
+                // 홈페이지 요소도 즉시 업데이트
+                document.querySelector(el.selector).innerHTML = val;
+            });
+
+            localStorage.setItem('siteContent', JSON.stringify(newData));
+
+            // 비밀번호 변경 처리 (입력값이 있을 때만)
+            const newPwd = document.getElementById('newAdminPassword').value;
+            if (newPwd.trim() !== '') {
+                localStorage.setItem('adminPwd', newPwd);
+            }
+
+            alert('모든 변경사항이 홈페이지에 성공적으로 적용되었습니다!');
+            closeAdmin();
+        }
+        
+        function openReservationModal(selectorId = null) {
+            document.getElementById('reservationModal').style.display = 'flex';
+            
+            // 현재 화면에 띄워져 있는 메뉴 이름들을 동적으로 읽어옵니다
+            const sv1Title = document.querySelector('#pricing-coffee-chat h3').innerText;
+            const sv2Title = document.querySelector('#pricing-mini-reading h3').innerText;
+            const sv3Title = document.querySelector('#pricing-deep-reading h3').innerText;
+
+            const selectEl = document.getElementById('res-menu');
+            selectEl.innerHTML = `
+                <option value="">메뉴를 선택해주세요</option>
+                <option value="${sv1Title}">${sv1Title}</option>
+                <option value="${sv2Title}">${sv2Title}</option>
+                <option value="${sv3Title}">${sv3Title}</option>
+            `;
+
+            // 클릭한 카드가 있다면 해당 메뉴로 자동 선택
+            if (selectorId) {
+                const targetTitle = document.querySelector(selectorId + ' h3').innerText;
+                selectEl.value = targetTitle;
+            } else {
+                selectEl.value = '';
+            }
+        }
+
+        function closeReservationModal() {
+            document.getElementById('reservationModal').style.display = 'none';
+        }
+
+        function submitReservation() {
+            const name = document.getElementById('res-name').value;
+            const phone = document.getElementById('res-phone').value;
+            const time = document.getElementById('res-time').value;
+            const menu = document.getElementById('res-menu').value;
+            const memo = document.getElementById('res-memo').value;
+            
+            if(!name || !phone || !time || !menu) {
+                alert('이름, 전화번호, 시간, 메뉴 항목을 모두 입력해 주세요.');
+                return;
+            }
+            
+            alert(`${name}님, 예약 신청이 접수되었습니다! \n선택 메뉴: ${menu}\n\n자세한 상담 진행을 위해 빠른 시일 내에 연락드리겠습니다.`);
+            
+            // 폼 초기화
+            document.getElementById('res-name').value = '';
+            document.getElementById('res-phone').value = '';
+            document.getElementById('res-time').value = '';
+            document.getElementById('res-menu').value = '';
+            document.getElementById('res-memo').value = '';
+            
+            closeReservationModal();
+        }
+
+        function toggleAccountInfo() {
+            const method = document.getElementById('pay-method').value;
+            if (method === '계좌이체') {
+                document.getElementById('pay-account-info').style.display = 'block';
+            } else {
+                document.getElementById('pay-account-info').style.display = 'none';
+            }
+        }
+
+        function openPaymentModal(selectorId = null) {
+            document.getElementById('paymentModal').style.display = 'flex';
+            
+            if(selectorId) {
+                const titleHtml = document.querySelector(selectorId + ' h3').innerHTML;
+                const priceHtml = document.querySelector(selectorId + ' .price').innerHTML;
+                document.getElementById('pay-product-name').innerHTML = titleHtml;
+                document.getElementById('pay-product-price').innerHTML = priceHtml;
+            }
+        }
+
+        function closePaymentModal() {
+            document.getElementById('paymentModal').style.display = 'none';
+        }
+
+        function submitPayment() {
+            const name = document.getElementById('pay-name').value;
+            const phone = document.getElementById('pay-phone').value;
+            const method = document.getElementById('pay-method').value;
+            
+            if(!name || !phone || !method) {
+                alert('주문자 이름, 전화번호 및 결제 수단을 모두 입력해주세요.');
+                return;
+            }
+            
+            alert(`${name}님, ${method}(으)로 결제를 진행합니다.\n(실제 결제는 연결되지 않은 데모 버전입니다.)`);
+            
+            // 폼 초기화
+            document.getElementById('pay-name').value = '';
+            document.getElementById('pay-phone').value = '';
+            document.getElementById('pay-method').value = '';
+            document.getElementById('pay-account-info').style.display = 'none';
+            
+            closePaymentModal();
+        }
+
+        // 모달 바깥 영역 클릭 시 닫히도록 설정
+        window.onclick = function(event) {
+            const adminModal = document.getElementById('adminModal');
+            const resModal = document.getElementById('reservationModal');
+            const payModal = document.getElementById('paymentModal');
+            if (event.target == adminModal) {
+                closeAdmin();
+            }
+            if (event.target == resModal) {
+                closeReservationModal();
+            }
+            if (event.target == payModal) {
+                closePaymentModal();
+            }
+        }
+    </script>
+</body>
+</html>
